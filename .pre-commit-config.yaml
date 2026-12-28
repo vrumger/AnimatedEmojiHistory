@@ -30,14 +30,14 @@ repos:
           - id: pyupgrade
             args: [--py37-plus]
     - repo: https://github.com/hhatto/autopep8
-      rev: v2.3.2
+      rev: v2.4.0
       hooks:
           - id: autopep8
     - repo: https://github.com/PyCQA/flake8
-      rev: 7.4.1
+      rev: 7.5.0
       hooks:
           - id: flake8
     - repo: https://github.com/pre-commit/mirrors-mypy
-      rev: v2.4.0
+      rev: v2.5.0
       hooks:
           - id: mypy
